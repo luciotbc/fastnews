@@ -35,3 +35,8 @@
 
 # Ignore VS Code files
 .vscode/*
+
+# Ignore .todo files
+*.todo
+
+/config/credentials/development.key

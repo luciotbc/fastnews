@@ -81,3 +81,7 @@ end
 
 # RSS reading and writing
 gem 'rss'
+
+# NLP Cloud API
+gem 'nlpcloud'
+gem 'rest-client'
