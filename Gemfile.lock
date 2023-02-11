@@ -166,6 +166,8 @@ GEM
     redis (4.8.1)
     regexp_parser (2.7.0)
     rexml (3.2.5)
+    rss (0.2.9)
+      rexml
     rubocop (1.45.1)
       json (~> 2.3)
       parallel (~> 1.10)
@@ -243,6 +245,7 @@ DEPENDENCIES
   puma (~> 5.0)
   rails (~> 7.0.4, >= 7.0.4.2)
   redis (~> 4.0)
+  rss
   rubocop
   rubocop-rails
   rubocop-rspec
