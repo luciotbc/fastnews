@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.0].define(version: 2023_02_11_004244) do
+ActiveRecord::Schema[7.0].define(version: 2023_02_11_010911) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -25,4 +25,17 @@ ActiveRecord::Schema[7.0].define(version: 2023_02_11_004244) do
     t.index ["name"], name: "index_content_sources_on_name", unique: true
   end
 
+  create_table "posts", force: :cascade do |t|
+    t.bigint "content_source_id", null: false
+    t.string "title"
+    t.string "link"
+    t.string "description"
+    t.string "author"
+    t.datetime "published_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["content_source_id"], name: "index_posts_on_content_source_id"
+  end
+
+  add_foreign_key "posts", "content_sources"
 end
