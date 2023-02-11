@@ -29,7 +29,9 @@ ActiveRecord::Schema[7.0].define(version: 2023_02_11_010911) do
     t.bigint "content_source_id", null: false
     t.string "title"
     t.string "link"
-    t.string "description"
+    t.string "body_raw"
+    t.string "body"
+    t.string "summary"
     t.string "author"
     t.datetime "published_at"
     t.datetime "created_at", null: false

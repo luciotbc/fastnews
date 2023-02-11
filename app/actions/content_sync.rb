@@ -17,7 +17,7 @@ class ContentSync < ApplicationAction
   def sync_post(content_source, item)
     Post.find_or_initialize_by(content_source_id: content_source.id, link: item.link) do |p|
       p.title = item.title
-      p.description = item.description
+      p.body_raw = item.description
       p.author = item.author
       p.published_at = item.pubDate
     end

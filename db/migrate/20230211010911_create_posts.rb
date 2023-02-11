@@ -4,7 +4,9 @@ class CreatePosts < ActiveRecord::Migration[7.0]
       t.references :content_source, null: false, foreign_key: true, index: true
       t.string :title
       t.string :link
-      t.string :description
+      t.string :body_raw
+      t.string :body
+      t.string :summary
       t.string :author
       t.datetime :published_at
 
