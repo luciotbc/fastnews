@@ -3,7 +3,7 @@
 class ContentSync < ApplicationAction
   def run
     ContentSource.active.each do |content_source|
-      URI.open(content_source.url) do |rss|
+      URI.parse(content_source.url).open do |rss|
         feed = RSS::Parser.parse(rss)
         feed.items.each do |item|
           sync_post(content_source, item).save!
@@ -18,6 +18,7 @@ class ContentSync < ApplicationAction
     Post.find_or_initialize_by(content_source_id: content_source.id, link: item.link) do |p|
       p.title = item.title
       p.body_raw = item.description
+      p.body = ActionController::Base.helpers.strip_tags(item.description)
       p.author = item.author
       p.published_at = item.pubDate
     end
