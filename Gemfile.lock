@@ -145,6 +145,7 @@ GEM
       mime-types-data (~> 3.2015)
     mime-types-data (3.2022.0105)
     mini_mime (1.1.2)
+    mini_portile2 (2.8.1)
     minitest (5.17.0)
     msgpack (1.6.0)
     multi_xml (0.6.0)
@@ -161,6 +162,9 @@ GEM
     nio4r (2.5.8)
     nlpcloud (1.0.37)
       rest-client (~> 2.1)
+    nokogiri (1.14.1)
+      mini_portile2 (~> 2.8.0)
+      racc (~> 1.4)
     nokogiri (1.14.1-arm64-darwin)
       racc (~> 1.4)
     pagy (6.0.1)
@@ -249,6 +253,8 @@ GEM
       sprockets (>= 3.0.0)
     stimulus-rails (1.2.1)
       railties (>= 6.0.0)
+    tailwindcss-rails (2.0.22)
+      railties (>= 6.0.0)
     tailwindcss-rails (2.0.22-arm64-darwin)
       railties (>= 6.0.0)
     thor (1.2.1)
@@ -286,6 +292,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-22
+  ruby
 
 DEPENDENCIES
   avo
