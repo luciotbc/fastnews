@@ -171,6 +171,7 @@ GEM
     net-smtp (0.3.3)
       net-protocol
     netrc (0.11.0)
+    newrelic_rpm (8.16.0)
     nio4r (2.5.8)
     nlpcloud (1.0.37)
       rest-client (~> 2.1)
@@ -335,6 +336,7 @@ DEPENDENCIES
   graphql
   importmap-rails
   jbuilder
+  newrelic_rpm
   nlpcloud
   pg (~> 1.1)
   puma (~> 5.0)

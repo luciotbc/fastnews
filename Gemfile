@@ -96,3 +96,6 @@ gem 'devise'
 # GraphQL
 gem 'graphql'
 gem "graphiql-rails"
+
+
+gem 'newrelic_rpm'
