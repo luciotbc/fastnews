@@ -3,7 +3,7 @@
 # For more information regarding these settings check out our docs https://docs.avohq.io
 Avo.configure do |config|
   ## == Routing ==
-  config.root_path = '/avo'
+  config.root_path = '/admin'
 
   # Where should the user be redirected when visting the `/avo` url
   # config.home_path = nil
@@ -18,6 +18,7 @@ Avo.configure do |config|
   end
 
   ## == Authentication ==
+  config.current_user_method = :current_user
   # config.current_user_method = {}
   # config.authenticate_with do
   # end
