@@ -20,5 +20,8 @@ module App
     #
     # config.time_zone = "Central Time (US & Canada)"
     config.eager_load_paths << Rails.root.join('lib')
+
+    # Sidekiq
+    config.active_job.queue_adapter = :sidekiq
   end
 end

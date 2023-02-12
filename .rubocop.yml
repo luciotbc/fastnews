@@ -12,6 +12,7 @@
 require:
   - rubocop-rails
   - rubocop-rspec
+  - rubocop-performance
 
 AllCops:
   DisplayCopNames: true
@@ -32,6 +33,7 @@ FrozenStringLiteralComment:
 
 Layout/LineLength:
   Max: 120
+  AllowedPatterns: ['\A#']
 
 Metrics/AbcSize:
   Max: 20

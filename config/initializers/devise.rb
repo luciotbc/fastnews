@@ -126,7 +126,7 @@ Devise.setup do |config|
   config.stretches = Rails.env.test? ? 1 : 12
 
   # Set up a pepper to generate the hashed password.
-  # config.pepper = '54d7214cd573cd6058abbb5b41c02f05162b3e4b3fa073d9e012b738dcd9d6b7e1f9b5464ff2142abae13b7f7695c0f2325c943cc1f47b41e5deca48c558bd2c'
+  # config.pepper = '54d7214cd573cd6058abbb5b41c02f05162b3e4b3fa073d9e012b738dcd9d6b7e1f9b5464ff2142abae13b7f7695c0f2325c943cc1f47b41e5deca48c558bd2c' # rubocop:disable Metrics/LineLength
 
   # Send a notification to the original email when the user's email is changed.
   # config.send_email_changed_notification = false
