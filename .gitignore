@@ -40,3 +40,4 @@
 *.todo
 
 /config/credentials/development.key
+.env
