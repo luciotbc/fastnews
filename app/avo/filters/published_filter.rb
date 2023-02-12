@@ -1,10 +1,12 @@
+# frozen_string_literal: true
+
 class PublishedFilter < Avo::Filters::BooleanFilter
-  self.name = "Published filter"
+  self.name = 'Published filter'
   # self.visible = -> do
   #   true
   # end
 
-  def apply(request, query, values)
+  def apply(_request, query, _values)
     query
   end
 

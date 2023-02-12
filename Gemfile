@@ -70,6 +70,7 @@ group :development do
   gem 'rubocop', require: false
   gem 'rubocop-rails', require: false
   gem 'rubocop-rspec', require: false
+  gem 'ruby-lsp'
 end
 
 group :test do
@@ -88,3 +89,6 @@ gem 'rest-client'
 
 # Avo
 gem 'avo'
+
+# Devise
+gem 'devise'

@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 class ContentSourceResource < Avo::BaseResource
   self.title = :id
   self.includes = []
