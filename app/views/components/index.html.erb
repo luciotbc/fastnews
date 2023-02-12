@@ -1,9 +1,10 @@
 <div>
+  <h1>Quentinhas do Ivaí</h1>
   <% @posts.each do |post| %>
     <div>
       <h2><strong><%= link_to post.title, post.link%></strong></h2>
       <p><%= post.summary %></p>
-      <br />
+      <hr />
     </div>
   <% end %>
 </div>

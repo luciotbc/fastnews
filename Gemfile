@@ -85,3 +85,6 @@ gem 'rss'
 # NLP Cloud API
 gem 'nlpcloud'
 gem 'rest-client'
+
+# Avo
+gem 'avo'
