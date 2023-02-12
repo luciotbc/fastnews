@@ -92,3 +92,7 @@ gem 'avo'
 
 # Devise
 gem 'devise'
+
+# GraphQL
+gem 'graphql'
+gem "graphiql-rails"
