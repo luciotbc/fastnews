@@ -41,3 +41,5 @@
 
 /config/credentials/development.key
 .env
+
+/config/credentials/production.key
