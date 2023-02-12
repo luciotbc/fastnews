@@ -8,6 +8,6 @@ module Types
     field :link, String, null: false
     field :summary, String, null: true
     field :author, String, null: true
-    field :published_at, GraphQL::Types::ISO8601Date, null: true
+    field :published_at, GraphQL::Types::ISO8601DateTime, null: true
   end
 end
