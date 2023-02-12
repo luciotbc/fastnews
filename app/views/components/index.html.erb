@@ -1,0 +1,9 @@
+<div>
+  <% @posts.each do |post| %>
+    <div>
+      <h2><strong><%= link_to post.title, post.link%></strong></h2>
+      <p><%= post.summary %></p>
+      <br />
+    </div>
+  <% end %>
+</div>
