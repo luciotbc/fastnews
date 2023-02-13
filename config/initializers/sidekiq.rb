@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
-redis_config = { url: ENV['REDIS_URL'] || ENV['REDISCLOUD_URL'] || 'redis://localhost:6379/' }
+# Use protocol 2 to support RedisCloud on Heroku ref: https://github.com/mperham/sidekiq/issues/5594#issuecomment-1302321968
+redis_config = { protocol: 2, url: ENV['REDIS_URL'] || ENV['REDISCLOUD_URL'] || 'redis://localhost:6379/' }
 
 Sidekiq.configure_server do |config|
   config.redis = redis_config
