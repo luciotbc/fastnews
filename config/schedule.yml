@@ -1,4 +1,4 @@
 content_sync_job:
-  cron: "*/10 * * * *" # Run every 10 minutes
+  cron: "*/10 7-23 * * *" # Run at every 10th minute past every hour from 7 through 23
   class: "ContentSyncJob"
   queue: default
