@@ -10,8 +10,10 @@ class ContentSourceResource < Avo::BaseResource
   field :id, as: :id
   # Fields generated from the model
   field :name, as: :text
+  field :posts, as: :number do |model|
+    model.posts.count
+  end
   field :url, as: :text
   field :bio, as: :text
   field :active, as: :boolean
-  # add fields here
 end
