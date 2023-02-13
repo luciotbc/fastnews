@@ -11,7 +11,7 @@ module Types
     field :posts, Types::PostType.connection_type, null: true
 
     def posts
-      Post.joins(:content_source).includes(:content_source).order(published_at: :desc).last(80)
+      Post.joins(:content_source).includes(:content_source).order(published_at: :desc).first(80)
     end
   end
 end
