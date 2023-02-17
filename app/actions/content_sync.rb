@@ -17,11 +17,15 @@ class ContentSync < ApplicationAction
   def sync_post(content_source, item)
     Post.find_or_initialize_by(content_source_id: content_source.id, published_at: item.pubDate) do |p|
       p.author = item.author
-      p.body = ActionController::Base.helpers.strip_tags(item.description)
+      p.body = clean_body(item.description)
       p.body_raw = item.description
       p.link = item.link
       p.published_at = item.pubDate
       p.title = item.title
     end
+  end
+
+  def clean_body(body)
+    ActionController::Base.helpers.strip_tags(body).squish.presence
   end
 end
