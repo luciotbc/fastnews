@@ -37,7 +37,7 @@ Avo.configure do |config|
   # config.authorization_client = :pundit
 
   ## == Localization ==
-  # config.locale = 'en-US'
+  config.locale = 'pt-BR'
 
   ## == Resource options ==
   # config.resource_controls_placement = :right
@@ -54,9 +54,9 @@ Avo.configure do |config|
   # config.cache_resource_filters = ->(current_user:, resource:) { current_user.cache_resource_filters?}
 
   ## == Customization ==
-  # config.app_name = 'Avocadelicious'
+  config.app_name = 'Ivai.news'
   # config.timezone = 'UTC'
-  # config.currency = 'USD'
+  config.currency = 'BRL'
   # config.hide_layout_when_printing = false
   # config.full_width_container = false
   # config.full_width_index_view = false
@@ -70,20 +70,20 @@ Avo.configure do |config|
   # config.field_wrapper_layout = true
 
   ## == Branding ==
-  # config.branding = {
-  #   colors: {
-  #     background: "248 246 242",
-  #     100 => "#CEE7F8",
-  #     400 => "#399EE5",
-  #     500 => "#0886DE",
-  #     600 => "#066BB2",
-  #   },
-  #   chart_colors: ["#0B8AE2", "#34C683", "#2AB1EE", "#34C6A8"],
-  #   logo: "/avo-assets/logo.png",
-  #   logomark: "/avo-assets/logomark.png",
-  #   placeholder: "/avo-assets/placeholder.svg",
-  #   favicon: "/avo-assets/favicon.ico"
-  # }
+  config.branding = {
+    #   colors: {
+    #     background: "248 246 242",
+    #     100 => "#CEE7F8",
+    #     400 => "#399EE5",
+    #     500 => "#0886DE",
+    #     600 => "#066BB2",
+    #   },
+    #   chart_colors: ["#0B8AE2", "#34C683", "#2AB1EE", "#34C6A8"],
+    logo: '/logo.png',
+    logomark: '/logomark.svg',
+    #   placeholder: "/avo-assets/placeholder.svg",
+    favicon: '/favicon.ico'
+  }
 
   ## == Breadcrumbs ==
   # config.display_breadcrumbs = true
