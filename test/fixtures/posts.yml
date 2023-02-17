@@ -4,8 +4,20 @@
 # model remove the "{}" from the fixture names and add the columns immediately
 # below each fixture, per the syntax in the comments below
 #
-one: {}
-# column: value
-#
-two: {}
-# column: value
+one: {
+ content_source: nyt,
+ title: "Why Are You Seeing So Many Bad Digital Ads Now?",
+ link: "https://www.nytimes.com/2023/02/11/technology/bad-digital-ads.html",
+ body_raw: "Scrolling past ads has rarely been enjoyable. But in recent months, people say the experience seems so much worse.",
+ body: "Scrolling past ads has rarely been enjoyable. But in recent months, people say the experience seems so much worse.",
+ summary: "Scrolling past ads has rarely been enjoyable. But in recent months, people say the experience seems so much worse.",
+}
+
+two: {
+ content_source: nyt,
+ title: "Beyond Silicon Valley, Spending on Technology Is Resilient",
+ link: "https://www.nytimes.com/2023/02/13/technology/technology-spending-resilient.html",
+ body_raw: "Despite an uncertain outlook, corporations plan to continue investing in their digital projects — a source of stability for the economy.",
+ body: "Despite an uncertain outlook, corporations plan to continue investing in their digital projects — a source of stability for the economy.",
+ summary: "Despite an uncertain outlook, corporations plan to continue investing in their digital projects — a source of stability for the economy.",
+}

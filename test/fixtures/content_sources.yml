@@ -4,8 +4,16 @@
 # model remove the "{}" from the fixture names and add the columns immediately
 # below each fixture, per the syntax in the comments below
 #
-one: {}
-# column: value
-#
-two: {}
-# column: value
+gn: {
+  name: "Google News",
+  url: "https://news.google.com/rss",
+  bio: nil,
+  active: false
+}
+
+nyt: {
+  name: "New York Times - Technology",
+  url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+  bio: nil,
+  active: true
+}

@@ -1,8 +1,0 @@
-<div>
-  <h1>Fast News</h1>
-    <ul>
-      <% @posts.each do |post| %>
-        <li><%= link_to "#{post.content_source.name} - #{post.title}", post.link%></li>
-      <% end %>
-    </ul>
-</div>
