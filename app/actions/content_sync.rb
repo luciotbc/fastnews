@@ -15,7 +15,7 @@ class ContentSync < ApplicationAction
   private
 
   def sync_post(content_source, item)
-    Post.find_or_initialize_by(content_source_id: content_source.id, link: item.link) do |p|
+    Post.find_or_initialize_by(content_source_id: content_source.id, published_at: item.pubDate) do |p|
       p.title = item.title
       p.body_raw = item.description
       p.body = ActionController::Base.helpers.strip_tags(item.description)
