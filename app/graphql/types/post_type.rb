@@ -10,5 +10,6 @@ module Types
     field :published_at, GraphQL::Types::ISO8601DateTime, null: true
     field :summary, String, null: true
     field :title, String, null: false
+    field :image_url, String, null: true
   end
 end
