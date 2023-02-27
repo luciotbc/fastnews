@@ -3,7 +3,11 @@
 class Post < ApplicationRecord
   belongs_to :content_source
 
+  delegate :show_images, to: :content_source
+
   def image_url
+    return unless show_images
+
     imgs = extract_image_urls
     imgs.present? ? imgs.first : nil
   end

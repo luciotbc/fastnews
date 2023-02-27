@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.0].define(version: 2023_02_12_070427) do
+ActiveRecord::Schema[7.0].define(version: 2023_02_27_122506) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -21,6 +21,7 @@ ActiveRecord::Schema[7.0].define(version: 2023_02_12_070427) do
     t.boolean "active", default: true, null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.boolean "show_images", default: true
     t.index ["active"], name: "index_content_sources_on_active"
     t.index ["name"], name: "index_content_sources_on_name", unique: true
   end

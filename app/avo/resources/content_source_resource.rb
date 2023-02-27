@@ -15,5 +15,6 @@ class ContentSourceResource < Avo::BaseResource
   end
   field :url, as: :text
   field :bio, as: :text
+  field :show_images, as: :boolean
   field :active, as: :boolean
 end
