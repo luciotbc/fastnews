@@ -98,6 +98,9 @@ gem 'devise'
 gem 'graphiql-rails'
 gem 'graphql'
 
+# CORS
+gem 'rack-cors'
+
 gem 'newrelic_rpm'
 
 gem 'sidekiq'
