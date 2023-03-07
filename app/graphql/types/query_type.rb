@@ -11,7 +11,7 @@ module Types
     field :posts, Types::PostType.connection_type, null: true
 
     def posts
-      Post.where.not(body: nil, summary: nil).includes(:content_source).order(published_at: :desc).limit(50)
+      Post.where.not(body: nil, summary: nil).includes(:content_source).order(published_at: :desc).limit(80)
     end
   end
 end
