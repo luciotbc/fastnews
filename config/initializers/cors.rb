@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 # Be sure to restart your server when you modify this file.
 
 # Avoid CORS issues when API is called from the frontend app.
@@ -7,8 +9,8 @@
 
 Rails.application.config.middleware.insert_before 0, Rack::Cors do
   allow do
-    origins(%r{http://(.*?)\.ivai\.news}, # principal domain
-            %r{http://(.*?)\.netlify\.app}, # netlify preview
+    origins(/^(.*\.|)ivai\.news$/, # principal domain
+            /^(.*\.|)netlify\.app$/, # netlify preview
             'localhost:3000', 'localhost:3001',
             '127.0.0.1:3000', '127.0.0.1:3001')
 
