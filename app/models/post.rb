@@ -6,22 +6,21 @@ class Post < ApplicationRecord
   delegate :show_images, to: :content_source
 
   def image_url
-    return unless show_images
-
-    imgs = extract_image_urls
+    imgs = image_urls
     imgs.present? ? imgs.first : nil
   end
 
-  def extract_image_urls
+  def image_urls
+    return unless show_images
+
     html_strs = body_raw.scan(/"(.*?)"/im).map do |i|
       i[0].to_s
     end
 
     urls = html_strs.select { |i| i =~ /(.jpg|.png|.jpeg|.gif)/im }.reject do |i|
-      ['.jpg', '.gif', '.png',
-       '.jpeg'].include?(i)
+      ['.jpg', '.gif', '.png', '.jpeg', '.webp'].include?(i)
     end
 
-    urls.map { |img| /^http/i.match?(img) ? img : URI.join(url, img) }
+    urls.select { |img| /^http/i.match?(img) }
   end
 end

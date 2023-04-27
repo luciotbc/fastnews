@@ -11,5 +11,6 @@ module Types
     field :summary, String, null: true
     field :title, String, null: false
     field :image_url, String, null: true
+    field :image_urls, [String], null: true
   end
 end
