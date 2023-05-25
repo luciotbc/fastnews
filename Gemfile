@@ -89,6 +89,9 @@ gem 'rss'
 gem 'nlpcloud'
 gem 'rest-client'
 
+# OpenAI API
+gem 'ruby-openai'
+
 # Avo
 gem 'avo'
 
