@@ -3,9 +3,10 @@
 require 'nlpcloud'
 
 module AiApi
-  class Client
+  class NLPCloud < Base
     NPLCLOUD_TOKEN = Rails.application.credentials.nplcloud.token
     DEFAULT_LANGUAGE = 'pt-br'
+
     class << self
       def client(model)
         NLPCloud::Client.new(

@@ -3,7 +3,7 @@
 class ContentSummarization < ApplicationAction
   def run
     Post.where(summary: nil).each do |post|
-      post.update(summary: AiApi::Client.summarization(post.body)) if post.body.present? && post.summary.blank?
+      post.update(summary: AiApi::OpenAi.summarization(post.body).strip) if post.body.present? && post.summary.blank?
     end
   end
 end

@@ -6,6 +6,6 @@ class ContentSyncJob
   def perform(*_args)
     ContentSync.new.run
 
-    # ContentSummarization.new.run if Rails.env.production?
+    ContentSummarization.new.run if Rails.env.production?
   end
 end
