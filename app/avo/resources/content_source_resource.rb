@@ -13,7 +13,7 @@ class ContentSourceResource < Avo::BaseResource
   field :posts, as: :number do |model|
     model.posts.count
   end
-  field :url, as: :text
+  field :url, as: :text, hide_on: [:index]
   field :bio, as: :text
   field :show_images, as: :boolean
   field :active, as: :boolean
