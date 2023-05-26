@@ -4,6 +4,7 @@ desc 'This task is called by the Heroku scheduler add-on'
 task content_sync: :environment do
   puts 'Updating feed...'
   ContentSync.new.run
-
+  puts 'Generate sumamarization...'
+  ContentSummarization.new.run
   puts 'done.'
 end
