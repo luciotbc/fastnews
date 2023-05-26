@@ -3,7 +3,7 @@
 require 'nlpcloud'
 
 module AiApi
-  class NLPCloud < Base
+  class NlpCloud < Base
     NPLCLOUD_TOKEN = Rails.application.credentials.nplcloud.token
     DEFAULT_LANGUAGE = 'pt-br'
 
