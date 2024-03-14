@@ -5,6 +5,6 @@ task content_sync: :environment do
   puts 'Updating feed...'
   ContentSync.new.run
   puts 'Generate sumamarization...'
-  ContentSummarization.new.run
+  # ContentSummarization.new.run
   puts 'done.'
 end
