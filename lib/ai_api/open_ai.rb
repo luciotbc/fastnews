@@ -12,7 +12,7 @@ module AiApi
       def summarization(text)
         response = client.completions(
           parameters: {
-            model: 'text-davinci-003',
+            model: 'davinci-002',
             prompt: "Resuma a notícia para um aluno do ensino fundamental: #{text}",
             temperature: 0.7,
             max_tokens: 256,
