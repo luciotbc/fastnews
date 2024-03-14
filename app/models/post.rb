@@ -22,6 +22,10 @@ class Post < ApplicationRecord
        '.jpeg'].include?(i)
     end
 
-    urls.map { |img| /^http/i.match?(img) ? img : URI.join(url, img) }
+    begin
+      urls.map { |img| /^http/i.match?(img) ? img : URI.join(url, img) }
+    rescue NameError
+      []
+    end
   end
 end
