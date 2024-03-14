@@ -43,10 +43,8 @@ class PostResource < Avo::BaseResource
 
   field :image_url, as: :external_image
 
-  field :title, as: :text, format_using: ->(value) { value.truncate(50) }
-  field :link, as: :text, format_using: lambda { |value|
-                                          link_to(value.truncate(50), value, target: '_blank', rel: 'noopener')
-                                        }
+  field :title, as: :text
+  field :link, as: :text
 
   field :summary, as: :textarea
   field :body, as: :textarea

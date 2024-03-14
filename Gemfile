@@ -93,7 +93,7 @@ gem 'rest-client'
 gem 'ruby-openai'
 
 # Avo
-gem 'avo'
+gem 'avo', '~> 2'
 
 # Devise
 gem 'devise'
