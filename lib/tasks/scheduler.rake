@@ -7,3 +7,10 @@ task content_sync: :environment do
 
   puts 'done.'
 end
+
+task content_summarization: :environment do
+  puts 'Generate sumamarization...'
+
+  ContentSummarization.new.run
+  puts 'done.'
+end
